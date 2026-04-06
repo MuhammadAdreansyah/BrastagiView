@@ -1,7 +1,13 @@
 import type { NextConfig } from "next";
 
+const basePath = "/BrastagiView";
+
 const nextConfig: NextConfig = {
+  basePath,
+  assetPrefix: basePath,
+  output: "export",
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
