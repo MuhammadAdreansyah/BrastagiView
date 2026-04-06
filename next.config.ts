@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
-const basePath = "/BrastagiView";
+const isGithubPages = process.env.GITHUB_ACTIONS === "true";
+const basePath = isGithubPages ? "/BrastagiView" : "";
 
 const nextConfig: NextConfig = {
   basePath,
